@@ -1,0 +1,5 @@
+abc123|Alice|alice@example.com|2024-01-01T10:00:00Z|3|10|2|init project
+def456|Bob|bob@example.com|2024-01-02T11:00:00Z|1|5|0|fix build
+ghi789|Alice|alice@example.com|2024-02-01T09:00:00Z|2|8|1|add feature
+jkl012|Carol|carol@example.com|2024-03-01T12:00:00Z|4|20|5|refactor core
+mno345|Bob|bob@example.com|2024-03-15T08:30:00Z|2|3|3|patch
